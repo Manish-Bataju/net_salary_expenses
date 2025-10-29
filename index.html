@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expenses Calculator</title>
+    <link rel="stylesheet" href="style.css">    
+
+</head>
+<body>
+    <div class="calculator">
+        <!-- title for the app -->
+        <div class="title">Net Salary Expenses Calculator</div>
+
+        <!-- takes user Salary input -->
+        <label for="salaryInput"> Salary: </label>
+        <input id= "salaryInput"  type="number" placeholder="in Numbers"/>
+
+        <!-- takes user Expense Input -->
+        <label for="expensesInput"> Expenses: </label>
+        <input id="expensesInput" type="number" placeholder="in Numbers">
+
+        <!-- Button to calculate -->
+        <button id="calculate_btn" aria-label="calculate net salary" type="submit">Calculate</button>
+
+         <!-- Message Display Screen -->
+        <div class="message_display" id="message"> </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

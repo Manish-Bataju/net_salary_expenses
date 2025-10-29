@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.4rem;
+    font-family: 'Poppins';
+}
+
+:root{
+    --primary-txt-color: #03045e;    /*deep navy for contrast with background*/
+    --main-bg-color: linear-gradient(120deg, hsla(298, 68%, 90%, 1) 0%, hsla(30, 82%, 91%, 1) 100%);
+    --primary-bg-color: #fffcf2;     /* Off white for calm background*/
+    --font-size: 1rem;                  /* 16px default rem value */
+    --button-bg-color: #d3d3d3;
+    --accent-gradient: linear-gradient(90deg, hsla(152, 100%, 50%, 1), hsla(186, 100%, 69%, 1));
+    --hover-bg-color: #ffdc6b;
+}
+
+.calculator{
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    width: clamp(300px, 50%, 600px);
+    padding: min(20px, 4rem);
+    background: var(--main-bg-color);
+    gap: .6rem;
+    transform: translate(50px, 50px);
+    position: relative;
+}
+
+.title{
+    text-align: center;
+    font-size: clamp(.9rem, 2vw, 1.5rem);
+    font-weight: 600;
+    font-family: 'Poppins';
+    margin: 0 0 1rem 0;
+}
+
+input{
+  padding: 0.3rem;
+  font-size: var(--font-size);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#calculate_btn::before{
+    position:absolute;
+    content: "";
+    display: block;
+    background: var(--accent-gradient);
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    margin-bottom: 2px;
+}
+button{
+    position: relative;
+    padding: clamp(.3rem, 1vw, 1.2rem);
+    margin: 10px auto;
+    font-size: 1rem;
+    background-color: var(--button-bg-color);
+    border: none;
+    border-radius: 5px;
+    
+}
+button:focus {
+  outline: 2px solid var(--primary-txt-color);
+  outline-offset: 2px;
+}
+
+button:hover{
+    background-color: var(--hover-bg-color);
+}
+
+.message_display{
+    width= clamp(.8rem, 2vw, 1.5rem);
+    height: 50px;
+    background: var(--primary-bg-color);
+    border-radius: 5px;
+    color: var(--primary-txt-color);
+
+}
